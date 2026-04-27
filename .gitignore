@@ -1,0 +1,23 @@
+# Android Studio / IntelliJ
+.idea/
+*.iml
+.gradle/
+local.properties
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aar
+*.jks
+
+# Logs
+/log/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Project specific
+/app/build/
+/app/google-services.json
